@@ -228,13 +228,13 @@
     "conf": "high"
   },
   "jiangnan-linjunjie": {
-    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/cd/d1/69cdd15b-a126-c8e6-907e-71818aa3602d/mzaf_7511039411341655106.plus.aac.p.m4a",
-    "trackId": 1073049129,
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/0a/1f/0d0a1f64-1faa-01a3-6b82-3f71c7f1ad53/mzaf_6171234305789252058.plus.aac.p.m4a",
+    "trackId": 1071753628,
     "title": "江南",
     "artist": "林俊傑",
-    "album": "林俊傑2003年-2010年作品精選集",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/97/b6/4f/97b64fc0-ef82-19d3-06b8-26a57b8daae2/dj.qzfbgnvr.jpg/600x600bb.jpg",
-    "link": "https://music.apple.com/tw/album/%E6%B1%9F%E5%8D%97/1073049123?i=1073049129&uo=4",
+    "album": "第二天堂(江南)",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/9b/98/eb/9b98ebae-69b1-8009-678c-65e94124e0a8/dj.cqtiyqmo.jpg/600x600bb.jpg",
+    "link": "https://music.apple.com/tw/album/%E6%B1%9F%E5%8D%97/1071753622?i=1071753628&uo=4",
     "released": "2004",
     "country": "TW",
     "conf": "high"
@@ -348,7 +348,7 @@
     "conf": "high"
   },
   "haojiubujian-chenyixun": {
-    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/a3/1c/bda31c18-b297-73f5-3c6e-b63b70db0d1d/mzaf_4864709338883159664.plus.aac.p.m4a",
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/c1/9a/b8c19ac0-ca24-c2f0-fa37-f6b671de2978/mzaf_2801825187020741091.plus.aac.p.m4a",
     "trackId": 1443826329,
     "title": "好久不見",
     "artist": "陳奕迅",
@@ -360,7 +360,7 @@
     "conf": "high"
   },
   "aiqingzhuanyi-chenyixun": {
-    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/4e/c3/f84ec3f9-f70f-8be7-fd90-fc7cf84dbd26/mzaf_4403986738889694149.plus.aac.p.m4a",
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/f3/51/14f351ae-cb9a-13a1-a7fa-ca289be16ea4/mzaf_12874004461540718019.plus.aac.p.m4a",
     "trackId": 1443826330,
     "title": "愛情轉移 (國)",
     "artist": "陳奕迅",
@@ -828,13 +828,13 @@
     "conf": "high"
   },
   "yanyuan-xuezhiqian": {
-    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/1d/bc/5c1dbc23-bde6-7276-a97b-78f5c325fa59/mzaf_1879729394428684960.plus.aac.p.m4a",
-    "trackId": 1787930244,
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/8c/91/f08c91dd-8f37-66ad-4737-e4ba583933ea/mzaf_8617387820626563615.plus.aac.p.m4a",
+    "trackId": 1787929825,
     "title": "演員",
     "artist": "薛之謙",
-    "album": "初學者",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/09/04/b009043f-f576-54ce-5b1f-d7896d6933c0/9555150772273.jpg/600x600bb.jpg",
-    "link": "https://music.apple.com/tw/album/%E6%BC%94%E5%93%A1/1787929894?i=1787930244&uo=4",
+    "album": "紳士 - Single",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/1e/51/ba1e5106-db66-af4a-f704-cb0bfd2b3063/9787798506518.jpg/600x600bb.jpg",
+    "link": "https://music.apple.com/tw/album/%E6%BC%94%E5%93%A1/1787929823?i=1787929825&uo=4",
     "released": "2015",
     "country": "TW",
     "conf": "high"
@@ -1200,13 +1200,13 @@
     "conf": "high"
   },
   "xiaoshouladashou-liangjingru": {
-    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/90/47/549047f0-6faf-2e00-c605-7bc978482928/mzaf_8154821048863638480.plus.aac.p.m4a",
-    "trackId": 1095584449,
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/aa/35/2baa35b6-692a-5e83-7aad-e074bae83592/mzaf_2089983121209579321.plus.aac.p.m4a",
+    "trackId": 1095245184,
     "title": "小手拉大手",
     "artist": "梁靜茹",
-    "album": "現在開始我愛你 (戀愛的力量-下集) [新歌+精選]",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/ba/bb/8c/babb8cb7-cf31-66e8-d18c-faec3d13a304/BD0042-_-_I_Love_You_Hereafter.jpg/600x600bb.jpg",
-    "link": "https://music.apple.com/tw/album/%E5%B0%8F%E6%89%8B%E6%8B%89%E5%A4%A7%E6%89%8B/1095584283?i=1095584449&uo=4",
+    "album": "親親",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2f/46/dc/2f46dc80-3bd6-c03c-3741-769a59c7e64d/RD1772-_-_KISSING_THE_FUTURE_OF_LOVE.jpg/600x600bb.jpg",
+    "link": "https://music.apple.com/tw/album/%E5%B0%8F%E6%89%8B%E6%8B%89%E5%A4%A7%E6%89%8B/1095245171?i=1095245184&uo=4",
     "released": "2006",
     "country": "TW",
     "conf": "high"
@@ -1308,13 +1308,13 @@
     "conf": "high"
   },
   "huaxin-zhouhuajian": {
-    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/62/f3/3962f3b3-40d6-37e2-827e-aa3be01b0ab3/mzaf_2572341373968499952.plus.aac.p.m4a",
-    "trackId": 588961018,
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/9a/2a/449a2a7e-9372-cc80-e4c0-ab7b86eba12a/mzaf_10799847911115878161.plus.aac.p.m4a",
+    "trackId": 151291889,
     "title": "花心",
     "artist": "周華健",
-    "album": "滾石香港黃金十年-周華健精選",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a7/4e/a6/a74ea60b-ea6c-2d2e-89d6-d806a709478e/dj.xiogbien.jpg/600x600bb.jpg",
-    "link": "https://music.apple.com/tw/album/%E8%8A%B1%E5%BF%83/588960918?i=588961018&uo=4",
+    "album": "花心",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1b/9a/b9/1b9ab984-b624-d41b-5ca1-eaf5c3f8901f/dj.zmujycuz.jpg/600x600bb.jpg",
+    "link": "https://music.apple.com/tw/album/%E8%8A%B1%E5%BF%83/151290612?i=151291889&uo=4",
     "released": "1993",
     "country": "TW",
     "conf": "high"
@@ -1524,13 +1524,13 @@
     "conf": "high"
   },
   "dang-donglihuoju": {
-    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/65/1a/73651ac2-2971-66b1-3089-86a7a25add51/mzaf_18197701108546735176.plus.aac.p.m4a",
-    "trackId": 564121520,
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/a1/c6/f9a1c66c-ea1c-5154-ebc0-19ecfc214492/mzaf_14224449818848189733.plus.aac.p.m4a",
+    "trackId": 1184756597,
     "title": "當",
     "artist": "動力火車",
-    "album": "就是紅光輝全紀錄",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/6a/5e/3f/6a5e3f2f-4262-d601-9659-a984047ba7b1/asset.jpg/600x600bb.jpg",
-    "link": "https://music.apple.com/tw/album/%E7%95%B6/563828576?i=564121520&uo=4",
+    "album": "20新歌Duet精選",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/55/98/37/559837c4-a482-4dcb-6ad0-d71d538c718f/cover_1400.jpg/600x600bb.jpg",
+    "link": "https://music.apple.com/tw/album/%E7%95%B6/1184258450?i=1184756597&uo=4",
     "released": "2004",
     "country": "TW",
     "conf": "high"
@@ -2088,14 +2088,14 @@
     "conf": "high"
   },
   "shuipingxian-backnumber": {
-    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/aa/aa/65aaaaf9-1c8b-751d-1126-1a9d21c029a7/mzaf_4580761913377706553.plus.aac.p.m4a",
-    "trackId": 1653123456,
+    "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/08/59/4e0859ce-2631-55a7-4a1e-98eb72374fe2/mzaf_5046916400959707563.plus.aac.p.m4a",
+    "trackId": 1579439168,
     "title": "水平線",
     "artist": "back number",
-    "album": "ユーモア",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/98/2c/26/982c2609-db22-e5eb-5955-fa02d20f9a50/22UM1IM29730.rgb.jpg/600x600bb.jpg",
-    "link": "https://music.apple.com/jp/album/%E6%B0%B4%E5%B9%B3%E7%B7%9A/1653123045?i=1653123456&uo=4",
-    "released": "2020",
+    "album": "水平線 - Single",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/d6/8f/bdd68f1b-8588-3e91-faab-ab9d7ca35c2f/21UMGIM28078.rgb.jpg/600x600bb.jpg",
+    "link": "https://music.apple.com/jp/album/%E6%B0%B4%E5%B9%B3%E7%B7%9A/1579439167?i=1579439168&uo=4",
+    "released": "2021",
     "country": "JP",
     "conf": "high"
   },
